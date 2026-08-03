@@ -1,0 +1,25 @@
+# Multi-document fixture mixing a stable API, a removed pre-release API, and a
+# Backstage catalog entity that must not be counted as a Kubernetes resource.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: backstage
+spec:
+  replicas: 1
+---
+apiVersion: networking.k8s.io/v1beta1
+kind: Ingress
+metadata:
+  name: backstage-ingress
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: fixture-component
+spec:
+  type: service
+---
+apiVersion: scaffolder.backstage.io/v1beta3
+kind: Template
+metadata:
+  name: fixture-template

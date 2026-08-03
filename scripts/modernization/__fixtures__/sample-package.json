@@ -1,0 +1,26 @@
+{
+  "name": "@internal/fixture-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "backstage": {
+    "role": "frontend-plugin"
+  },
+  "dependencies": {
+    "@backstage/ui": "workspace:^",
+    "@material-ui/core": "^4.12.4",
+    "@material-ui/icons": "^4.9.1",
+    "express": "^4.22.0",
+    "express-promise-router": "^4.1.1",
+    "next": "16.2.6",
+    "react": "^18.0.2",
+    "react-dom": "^18.0.2",
+    "unrelated-library": "^1.0.0"
+  },
+  "devDependencies": {
+    "react": "^18.0.2",
+    "some-dev-tool": "*"
+  },
+  "peerDependencies": {
+    "react": "^17.0.0 || ^18.0.0"
+  }
+}

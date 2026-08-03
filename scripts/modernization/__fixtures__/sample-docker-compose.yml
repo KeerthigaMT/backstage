@@ -1,0 +1,8 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_PASSWORD: fixture
+  # No tag — must be reported as unknown.
+  cache:
+    image: redis

@@ -1,0 +1,5015 @@
+{
+  "schemaVersion": 1,
+  "repository": {
+    "kind": "backstage-typescript-yarn-monorepo",
+    "packageManager": "yarn@4.8.1",
+    "nodeEngines": "22 || 24",
+    "workspacePatterns": [
+      "packages/*",
+      "plugins/*"
+    ]
+  },
+  "totals": {
+    "packages": 236,
+    "dockerfiles": 8,
+    "composeFiles": 2,
+    "helmCharts": 1,
+    "kubernetesManifests": 9,
+    "terraformFiles": 1,
+    "pulumiProjects": 0,
+    "workflows": 49,
+    "backstageEntityFiles": 306
+  },
+  "packageRoles": [
+    {
+      "role": "backend",
+      "count": 1
+    },
+    {
+      "role": "backend-plugin",
+      "count": 18
+    },
+    {
+      "role": "backend-plugin-module",
+      "count": 76
+    },
+    {
+      "role": "cli",
+      "count": 6
+    },
+    {
+      "role": "cli-module",
+      "count": 13
+    },
+    {
+      "role": "common-library",
+      "count": 23
+    },
+    {
+      "role": "frontend",
+      "count": 3
+    },
+    {
+      "role": "frontend-plugin",
+      "count": 23
+    },
+    {
+      "role": "frontend-plugin-module",
+      "count": 3
+    },
+    {
+      "role": "node-library",
+      "count": 30
+    },
+    {
+      "role": "unknown",
+      "count": 8
+    },
+    {
+      "role": "web-library",
+      "count": 32
+    }
+  ],
+  "signals": [
+    {
+      "id": "express",
+      "category": "backend",
+      "packageCount": 45,
+      "occurrenceCount": 45,
+      "declaredVersions": [
+        "^4.22.0"
+      ],
+      "unknownVersionCount": 0,
+      "occurrences": [
+        {
+          "path": "packages/backend-defaults/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/backend-dynamic-feature-service/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/backend-openapi-utils/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/backend-test-utils/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/cli-module-github/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/app-backend/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/app-node/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-backend-module-atlassian-provider/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-backend-module-auth0-provider/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-backend-module-aws-alb-provider/package.json",
+          "detail": "express (devDependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-backend-module-azure-easyauth-provider/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-backend-module-bitbucket-provider/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-backend-module-cloudflare-access-provider/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-backend-module-gcp-iap-provider/package.json",
+          "detail": "express (devDependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-backend-module-gitlab-provider/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-backend-module-guest-provider/package.json",
+          "detail": "express (devDependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-backend-module-microsoft-provider/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-backend-module-oidc-provider/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-backend-module-okta-provider/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-backend-module-onelogin-provider/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-backend-module-openshift-provider/package.json",
+          "detail": "express (devDependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-backend-module-pinniped-provider/package.json",
+          "detail": "express (devDependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-backend/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-node/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-backend-module-incremental-ingestion/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-backend-module-unprocessed/package.json",
+          "detail": "express (devDependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-backend/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/connections-example-backend/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/devtools-backend/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/events-backend/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/events-node/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/example-todo-list-backend/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/gateway-backend/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/kubernetes-backend/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/mcp-actions-backend/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/notifications-backend/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/permission-backend/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/permission-node/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/proxy-backend/package.json",
+          "detail": "express (devDependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/scaffolder-backend/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/search-backend/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/signals-backend/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs-backend/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs-node/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/user-settings-backend/package.json",
+          "detail": "express (dependencies)",
+          "version": "^4.22.0",
+          "versionConfidence": "declared"
+        }
+      ]
+    },
+    {
+      "id": "express-promise-router",
+      "category": "backend",
+      "packageCount": 22,
+      "occurrenceCount": 22,
+      "declaredVersions": [
+        "^4.1.0",
+        "^4.1.1"
+      ],
+      "unknownVersionCount": 0,
+      "occurrences": [
+        {
+          "path": "packages/backend-defaults/package.json",
+          "detail": "express-promise-router (dependencies)",
+          "version": "^4.1.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/backend-dynamic-feature-service/package.json",
+          "detail": "express-promise-router (dependencies)",
+          "version": "^4.1.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/backend-openapi-utils/package.json",
+          "detail": "express-promise-router (dependencies)",
+          "version": "^4.1.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/app-backend/package.json",
+          "detail": "express-promise-router (dependencies)",
+          "version": "^4.1.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-backend-module-oidc-provider/package.json",
+          "detail": "express-promise-router (devDependencies)",
+          "version": "^4.1.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-backend/package.json",
+          "detail": "express-promise-router (dependencies)",
+          "version": "^4.1.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-node/package.json",
+          "detail": "express-promise-router (devDependencies)",
+          "version": "^4.1.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-backend-module-incremental-ingestion/package.json",
+          "detail": "express-promise-router (dependencies)",
+          "version": "^4.1.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-backend-module-unprocessed/package.json",
+          "detail": "express-promise-router (dependencies)",
+          "version": "^4.1.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/connections-example-backend/package.json",
+          "detail": "express-promise-router (dependencies)",
+          "version": "^4.1.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/devtools-backend/package.json",
+          "detail": "express-promise-router (dependencies)",
+          "version": "^4.1.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/events-backend/package.json",
+          "detail": "express-promise-router (dependencies)",
+          "version": "^4.1.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/example-todo-list-backend/package.json",
+          "detail": "express-promise-router (dependencies)",
+          "version": "^4.1.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/kubernetes-backend/package.json",
+          "detail": "express-promise-router (dependencies)",
+          "version": "^4.1.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/mcp-actions-backend/package.json",
+          "detail": "express-promise-router (dependencies)",
+          "version": "^4.1.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/notifications-backend/package.json",
+          "detail": "express-promise-router (dependencies)",
+          "version": "^4.1.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/permission-backend/package.json",
+          "detail": "express-promise-router (dependencies)",
+          "version": "^4.1.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/permission-node/package.json",
+          "detail": "express-promise-router (dependencies)",
+          "version": "^4.1.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/proxy-backend/package.json",
+          "detail": "express-promise-router (dependencies)",
+          "version": "^4.1.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/signals-backend/package.json",
+          "detail": "express-promise-router (dependencies)",
+          "version": "^4.1.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs-backend/package.json",
+          "detail": "express-promise-router (dependencies)",
+          "version": "^4.1.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/user-settings-backend/package.json",
+          "detail": "express-promise-router (dependencies)",
+          "version": "^4.1.0",
+          "versionConfidence": "declared"
+        }
+      ]
+    },
+    {
+      "id": "backstage-ui",
+      "category": "frontend",
+      "packageCount": 24,
+      "occurrenceCount": 24,
+      "declaredVersions": [],
+      "unknownVersionCount": 24,
+      "occurrences": [
+        {
+          "path": "packages/app-legacy/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        },
+        {
+          "path": "packages/app/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        },
+        {
+          "path": "packages/core-app-api/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        },
+        {
+          "path": "packages/core-components/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        },
+        {
+          "path": "packages/dev-utils/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        },
+        {
+          "path": "packages/frontend-dev-utils/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        },
+        {
+          "path": "packages/techdocs-cli-embedded-app/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        },
+        {
+          "path": "plugins/api-docs/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        },
+        {
+          "path": "plugins/app-visualizer/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        },
+        {
+          "path": "plugins/app/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        },
+        {
+          "path": "plugins/auth/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        },
+        {
+          "path": "plugins/catalog-graph/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        },
+        {
+          "path": "plugins/catalog-react/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        },
+        {
+          "path": "plugins/catalog-unprocessed-entities/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        },
+        {
+          "path": "plugins/catalog/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        },
+        {
+          "path": "plugins/devtools/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        },
+        {
+          "path": "plugins/mui-to-bui/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        },
+        {
+          "path": "plugins/notifications/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        },
+        {
+          "path": "plugins/org/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        },
+        {
+          "path": "plugins/scaffolder-react/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        },
+        {
+          "path": "plugins/scaffolder/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        },
+        {
+          "path": "plugins/search/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        },
+        {
+          "path": "plugins/techdocs/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        },
+        {
+          "path": "plugins/user-settings/package.json",
+          "detail": "@backstage/ui (dependencies)",
+          "version": "workspace:^",
+          "versionConfidence": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "material-ui-v4",
+      "category": "frontend",
+      "packageCount": 41,
+      "occurrenceCount": 96,
+      "declaredVersions": [
+        "4.0.0-alpha.61",
+        "^4.0.0-alpha.57",
+        "^4.0.0-alpha.60",
+        "^4.0.0-alpha.61",
+        "^4.10.0",
+        "^4.11.0",
+        "^4.11.3",
+        "^4.12.2",
+        "^4.12.4",
+        "^4.9.1",
+        "^4.9.13"
+      ],
+      "unknownVersionCount": 0,
+      "occurrences": [
+        {
+          "path": "packages/app-defaults/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/app-defaults/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/app-example-plugin/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/app-legacy/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/app-legacy/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/app-legacy/package.json",
+          "detail": "@material-ui/lab (dependencies)",
+          "version": "4.0.0-alpha.61",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/app/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/app/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/app/package.json",
+          "detail": "@material-ui/lab (dependencies)",
+          "version": "4.0.0-alpha.61",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/core-components/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/core-components/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/core-components/package.json",
+          "detail": "@material-ui/lab (dependencies)",
+          "version": "4.0.0-alpha.61",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/dev-utils/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/dev-utils/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/integration-react/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/integration-react/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/module-federation-common/package.json",
+          "detail": "@material-ui/core (peerDependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/module-federation-common/package.json",
+          "detail": "@material-ui/styles (peerDependencies)",
+          "version": "^4.10.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/techdocs-cli-embedded-app/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/techdocs-cli-embedded-app/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/test-utils/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/test-utils/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/theme/package.json",
+          "detail": "@material-ui/core (peerDependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/api-docs/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/api-docs/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/api-docs/package.json",
+          "detail": "@material-ui/lab (dependencies)",
+          "version": "4.0.0-alpha.61",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/app-react/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.9.13",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/app/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.9.13",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/app/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/app/package.json",
+          "detail": "@material-ui/lab (dependencies)",
+          "version": "^4.0.0-alpha.61",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-react/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.9.13",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-graph/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-graph/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-graph/package.json",
+          "detail": "@material-ui/lab (dependencies)",
+          "version": "4.0.0-alpha.61",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-import/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-import/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-import/package.json",
+          "detail": "@material-ui/lab (dependencies)",
+          "version": "4.0.0-alpha.61",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-react/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-react/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-react/package.json",
+          "detail": "@material-ui/lab (dependencies)",
+          "version": "4.0.0-alpha.61",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-unprocessed-entities/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.9.13",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-unprocessed-entities/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-unprocessed-entities/package.json",
+          "detail": "@material-ui/lab (dependencies)",
+          "version": "^4.0.0-alpha.60",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog/package.json",
+          "detail": "@material-ui/lab (dependencies)",
+          "version": "4.0.0-alpha.61",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/config-schema/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/config-schema/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/config-schema/package.json",
+          "detail": "@material-ui/lab (dependencies)",
+          "version": "4.0.0-alpha.61",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/devtools-react/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.9.13",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/devtools/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.9.13",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/devtools/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/devtools/package.json",
+          "detail": "@material-ui/lab (dependencies)",
+          "version": "^4.0.0-alpha.57",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/example-todo-list/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/example-todo-list/package.json",
+          "detail": "@material-ui/lab (dependencies)",
+          "version": "4.0.0-alpha.61",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/home-react/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/home-react/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/home/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/home/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/home/package.json",
+          "detail": "@material-ui/lab (dependencies)",
+          "version": "4.0.0-alpha.61",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/kubernetes-cluster/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/kubernetes-cluster/package.json",
+          "detail": "@material-ui/lab (dependencies)",
+          "version": "4.0.0-alpha.61",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/kubernetes-react/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.9.13",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/kubernetes-react/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.11.3",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/kubernetes-react/package.json",
+          "detail": "@material-ui/lab (dependencies)",
+          "version": "^4.0.0-alpha.61",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/kubernetes/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/org-react/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/org-react/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/org-react/package.json",
+          "detail": "@material-ui/lab (dependencies)",
+          "version": "4.0.0-alpha.61",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/org/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/org/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/org/package.json",
+          "detail": "@material-ui/lab (dependencies)",
+          "version": "4.0.0-alpha.61",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/scaffolder-react/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/scaffolder-react/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/scaffolder-react/package.json",
+          "detail": "@material-ui/lab (dependencies)",
+          "version": "4.0.0-alpha.61",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/scaffolder/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/scaffolder/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/scaffolder/package.json",
+          "detail": "@material-ui/lab (dependencies)",
+          "version": "4.0.0-alpha.61",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/search-react/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/search-react/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/search-react/package.json",
+          "detail": "@material-ui/lab (dependencies)",
+          "version": "4.0.0-alpha.61",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/search/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/search/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/signals-react/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.4",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/signals/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.4",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs-module-addons-contrib/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs-module-addons-contrib/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs-react/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs-react/package.json",
+          "detail": "@material-ui/styles (dependencies)",
+          "version": "^4.11.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs/package.json",
+          "detail": "@material-ui/lab (dependencies)",
+          "version": "4.0.0-alpha.61",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs/package.json",
+          "detail": "@material-ui/styles (dependencies)",
+          "version": "^4.10.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/user-settings/package.json",
+          "detail": "@material-ui/core (dependencies)",
+          "version": "^4.12.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/user-settings/package.json",
+          "detail": "@material-ui/icons (dependencies)",
+          "version": "^4.9.1",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/user-settings/package.json",
+          "detail": "@material-ui/lab (dependencies)",
+          "version": "4.0.0-alpha.61",
+          "versionConfidence": "declared"
+        }
+      ]
+    },
+    {
+      "id": "nextjs",
+      "category": "frontend",
+      "packageCount": 1,
+      "occurrenceCount": 1,
+      "declaredVersions": [
+        "16.2.6"
+      ],
+      "unknownVersionCount": 0,
+      "occurrences": [
+        {
+          "path": "docs-ui/package.json",
+          "detail": "next (dependencies)",
+          "version": "16.2.6",
+          "versionConfidence": "declared"
+        }
+      ]
+    },
+    {
+      "id": "react",
+      "category": "frontend",
+      "packageCount": 62,
+      "occurrenceCount": 119,
+      "declaredVersions": [
+        "19.2.7",
+        "^17.0.0 || ^18.0.0",
+        "^18.0.0",
+        "^18.0.2"
+      ],
+      "unknownVersionCount": 0,
+      "occurrences": [
+        {
+          "path": "docs-ui/package.json",
+          "detail": "react (dependencies)",
+          "version": "19.2.7",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "microsite/package.json",
+          "detail": "react (dependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/app-defaults/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/app-defaults/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/app-example-plugin/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/app-example-plugin/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/app-legacy/package.json",
+          "detail": "react (dependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/app/package.json",
+          "detail": "react (dependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/core-app-api/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/core-app-api/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/core-compat-api/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/core-compat-api/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/core-components/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/core-components/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/core-plugin-api/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/core-plugin-api/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/dev-utils/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/dev-utils/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-app-api/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-app-api/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-defaults/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-defaults/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-dev-utils/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-dev-utils/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-dynamic-feature-loader/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-dynamic-feature-loader/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-plugin-api/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-plugin-api/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-test-utils/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-test-utils/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/integration-react/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/integration-react/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/module-federation-common/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/module-federation-common/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/techdocs-cli-embedded-app/package.json",
+          "detail": "react (dependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/test-utils/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/test-utils/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/theme/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/theme/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/ui/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/ui/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/version-bridge/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/version-bridge/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/api-docs-module-protoc-gen-doc/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/api-docs-module-protoc-gen-doc/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/api-docs/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/api-docs/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/app-react/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/app-react/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/app-visualizer/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/app-visualizer/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/app/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/app/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-react/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-react/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-graph/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-graph/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-import/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-import/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-react/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-react/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-unprocessed-entities/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-unprocessed-entities/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/config-schema/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/config-schema/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/devtools-react/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/devtools-react/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/devtools/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/devtools/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/example-todo-list/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/example-todo-list/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/home-react/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/home-react/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/home/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/home/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/kubernetes-cluster/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/kubernetes-cluster/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/kubernetes-react/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/kubernetes-react/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/kubernetes/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/kubernetes/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/mui-to-bui/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/mui-to-bui/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/notifications/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/notifications/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/org-react/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/org-react/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/org/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/org/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/permission-react/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/permission-react/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/scaffolder-node-test-utils/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/scaffolder-node-test-utils/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/scaffolder-react/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/scaffolder-react/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/scaffolder/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/scaffolder/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/search-react/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/search-react/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/search/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/search/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/signals-react/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/signals-react/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/signals/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/signals/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs-addons-test-utils/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs-addons-test-utils/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs-module-addons-contrib/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs-module-addons-contrib/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs-react/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs-react/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/user-settings/package.json",
+          "detail": "react (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/user-settings/package.json",
+          "detail": "react (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        }
+      ]
+    },
+    {
+      "id": "react-dom",
+      "category": "frontend",
+      "packageCount": 62,
+      "occurrenceCount": 119,
+      "declaredVersions": [
+        "19.2.7",
+        "^17.0.0 || ^18.0.0",
+        "^18.0.0",
+        "^18.0.2"
+      ],
+      "unknownVersionCount": 0,
+      "occurrences": [
+        {
+          "path": "docs-ui/package.json",
+          "detail": "react-dom (dependencies)",
+          "version": "19.2.7",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "microsite/package.json",
+          "detail": "react-dom (dependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/app-defaults/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/app-defaults/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/app-example-plugin/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/app-example-plugin/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/app-legacy/package.json",
+          "detail": "react-dom (dependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/app/package.json",
+          "detail": "react-dom (dependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/core-app-api/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/core-app-api/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/core-compat-api/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/core-compat-api/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/core-components/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/core-components/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/core-plugin-api/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/core-plugin-api/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/dev-utils/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/dev-utils/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-app-api/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-app-api/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-defaults/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-defaults/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-dev-utils/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-dev-utils/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-dynamic-feature-loader/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-dynamic-feature-loader/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-plugin-api/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-plugin-api/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-test-utils/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/frontend-test-utils/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/integration-react/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/integration-react/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/module-federation-common/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/module-federation-common/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/techdocs-cli-embedded-app/package.json",
+          "detail": "react-dom (dependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/test-utils/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/test-utils/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/theme/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/theme/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/ui/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/ui/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/version-bridge/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "packages/version-bridge/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/api-docs-module-protoc-gen-doc/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/api-docs-module-protoc-gen-doc/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/api-docs/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/api-docs/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/app-react/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/app-react/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/app-visualizer/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/app-visualizer/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/app/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/app/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-react/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth-react/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/auth/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-graph/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-graph/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-import/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-import/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-react/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-react/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-unprocessed-entities/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog-unprocessed-entities/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/catalog/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/config-schema/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/config-schema/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/devtools-react/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/devtools-react/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/devtools/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/devtools/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/example-todo-list/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/example-todo-list/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/home-react/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/home-react/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/home/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/home/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/kubernetes-cluster/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/kubernetes-cluster/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/kubernetes-react/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/kubernetes-react/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/kubernetes/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/kubernetes/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/mui-to-bui/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/mui-to-bui/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/notifications/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/notifications/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/org-react/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/org-react/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/org/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/org/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/permission-react/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/permission-react/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/scaffolder-node-test-utils/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/scaffolder-node-test-utils/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/scaffolder-react/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/scaffolder-react/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/scaffolder/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/scaffolder/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/search-react/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/search-react/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/search/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/search/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/signals-react/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/signals-react/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/signals/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/signals/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs-addons-test-utils/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs-addons-test-utils/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs-module-addons-contrib/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs-module-addons-contrib/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs-react/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs-react/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/techdocs/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/user-settings/package.json",
+          "detail": "react-dom (devDependencies)",
+          "version": "^18.0.2",
+          "versionConfidence": "declared"
+        },
+        {
+          "path": "plugins/user-settings/package.json",
+          "detail": "react-dom (peerDependencies)",
+          "version": "^17.0.0 || ^18.0.0",
+          "versionConfidence": "declared"
+        }
+      ]
+    }
+  ],
+  "infrastructure": {
+    "dockerfiles": [
+      {
+        "path": ".devcontainer/Dockerfile",
+        "kind": "dockerfile",
+        "baseImages": [
+          {
+            "image": "mcr.microsoft.com/devcontainers/typescript-node",
+            "version": "22",
+            "versionConfidence": "declared",
+            "pinnedByDigest": false
+          }
+        ]
+      },
+      {
+        "path": "contrib/docker/devops/Dockerfile",
+        "kind": "dockerfile",
+        "baseImages": [
+          {
+            "image": "node",
+            "version": "${IMAGE_TAG}",
+            "versionConfidence": "declared",
+            "pinnedByDigest": false
+          }
+        ]
+      },
+      {
+        "path": "contrib/docker/frontend-with-nginx/Dockerfile.dockerbuild",
+        "kind": "dockerfile",
+        "baseImages": [
+          {
+            "image": "node",
+            "version": "20-buster",
+            "versionConfidence": "declared",
+            "pinnedByDigest": false
+          },
+          {
+            "image": "nginx",
+            "version": "mainline",
+            "versionConfidence": "declared",
+            "pinnedByDigest": false
+          }
+        ]
+      },
+      {
+        "path": "contrib/docker/frontend-with-nginx/Dockerfile.hostbuild",
+        "kind": "dockerfile",
+        "baseImages": [
+          {
+            "image": "nginx",
+            "version": "mainline",
+            "versionConfidence": "declared",
+            "pinnedByDigest": false
+          }
+        ]
+      },
+      {
+        "path": "contrib/docker/minimal-hardened-image/Dockerfile",
+        "kind": "dockerfile",
+        "baseImages": [
+          {
+            "image": "cgr.dev/chainguard/python",
+            "version": "latest-dev",
+            "versionConfidence": "declared",
+            "pinnedByDigest": false
+          },
+          {
+            "image": "cgr.dev/chainguard/wolfi-base",
+            "version": "unknown",
+            "versionConfidence": "unknown",
+            "pinnedByDigest": false
+          },
+          {
+            "image": "cgr.dev/chainguard/wolfi-base",
+            "version": "unknown",
+            "versionConfidence": "unknown",
+            "pinnedByDigest": false
+          }
+        ]
+      },
+      {
+        "path": "packages/backend/Dockerfile",
+        "kind": "dockerfile",
+        "baseImages": [
+          {
+            "image": "node",
+            "version": "24-trixie-slim",
+            "versionConfidence": "declared",
+            "pinnedByDigest": false
+          }
+        ]
+      },
+      {
+        "path": "packages/create-app/templates/default-app/packages/backend/Dockerfile",
+        "kind": "dockerfile",
+        "baseImages": [
+          {
+            "image": "node",
+            "version": "24-trixie-slim",
+            "versionConfidence": "declared",
+            "pinnedByDigest": false
+          }
+        ]
+      },
+      {
+        "path": "packages/create-app/templates/legacy-app/packages/backend/Dockerfile",
+        "kind": "dockerfile",
+        "baseImages": [
+          {
+            "image": "node",
+            "version": "24-trixie-slim",
+            "versionConfidence": "declared",
+            "pinnedByDigest": false
+          }
+        ]
+      }
+    ],
+    "composeFiles": [
+      {
+        "path": "docker-compose.deps.yml",
+        "kind": "docker-compose",
+        "images": [
+          {
+            "image": "postgres",
+            "version": "17.9",
+            "versionConfidence": "declared"
+          },
+          {
+            "image": "redis",
+            "version": "8.2.1-alpine",
+            "versionConfidence": "declared"
+          },
+          {
+            "image": "opensearchproject/opensearch",
+            "version": "2.19.5",
+            "versionConfidence": "declared"
+          }
+        ]
+      },
+      {
+        "path": "plugins/auth-backend/examples/docker-compose.oauth2-proxy.yaml",
+        "kind": "docker-compose",
+        "images": [
+          {
+            "image": "quay.io/oauth2-proxy/oauth2-proxy",
+            "version": "v7.2.1",
+            "versionConfidence": "declared"
+          }
+        ]
+      }
+    ],
+    "helmCharts": [
+      {
+        "path": "contrib/kubernetes/basic_kubernetes_example_with_helm/backstage/Chart.yaml",
+        "kind": "helm-chart",
+        "name": "backstage",
+        "chartApiVersion": "v1",
+        "version": "0.1.1-alpha.12",
+        "versionConfidence": "declared",
+        "appVersion": "1.0",
+        "appVersionConfidence": "declared"
+      }
+    ],
+    "kubernetesManifests": [
+      {
+        "path": "contrib/kubernetes/basic_kubernetes_example_with_helm/app.yaml",
+        "kind": "kubernetes-manifest",
+        "resources": [
+          {
+            "apiVersion": "apps/v1",
+            "kind": "Deployment",
+            "preRelease": false
+          }
+        ],
+        "backstageEntities": []
+      },
+      {
+        "path": "contrib/kubernetes/basic_kubernetes_example_with_helm/backend.yaml",
+        "kind": "kubernetes-manifest",
+        "resources": [
+          {
+            "apiVersion": "apps/v1",
+            "kind": "Deployment",
+            "preRelease": false
+          }
+        ],
+        "backstageEntities": []
+      },
+      {
+        "path": "contrib/kubernetes/basic_kubernetes_example_with_helm/backstage/templates/deployment.yaml",
+        "kind": "kubernetes-manifest",
+        "resources": [
+          {
+            "apiVersion": "apps/v1",
+            "kind": "Deployment",
+            "preRelease": false
+          },
+          {
+            "apiVersion": "apps/v1",
+            "kind": "Deployment",
+            "preRelease": false
+          }
+        ],
+        "backstageEntities": []
+      },
+      {
+        "path": "contrib/kubernetes/basic_kubernetes_example_with_helm/backstage/templates/ingress.yaml",
+        "kind": "kubernetes-manifest",
+        "resources": [
+          {
+            "apiVersion": "networking.k8s.io/v1beta1",
+            "kind": "Ingress",
+            "preRelease": true
+          },
+          {
+            "apiVersion": "networking.k8s.io/v1beta1",
+            "kind": "Ingress",
+            "preRelease": true
+          }
+        ],
+        "backstageEntities": []
+      },
+      {
+        "path": "contrib/kubernetes/basic_kubernetes_example_with_helm/backstage/templates/service.yaml",
+        "kind": "kubernetes-manifest",
+        "resources": [
+          {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "preRelease": false
+          },
+          {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "preRelease": false
+          }
+        ],
+        "backstageEntities": []
+      },
+      {
+        "path": "contrib/kubernetes/basic_kubernetes_example_with_helm/ingress.yaml",
+        "kind": "kubernetes-manifest",
+        "resources": [
+          {
+            "apiVersion": "extensions/v1beta1",
+            "kind": "Ingress",
+            "preRelease": true
+          }
+        ],
+        "backstageEntities": []
+      },
+      {
+        "path": "contrib/kubernetes/basic_kubernetes_example_with_helm/service.yaml",
+        "kind": "kubernetes-manifest",
+        "resources": [
+          {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "preRelease": false
+          },
+          {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "preRelease": false
+          }
+        ],
+        "backstageEntities": []
+      },
+      {
+        "path": "plugins/kubernetes-backend/examples/dice-roller/dice-roller-manifests.yaml",
+        "kind": "kubernetes-manifest",
+        "resources": [
+          {
+            "apiVersion": "apps/v1",
+            "kind": "Deployment",
+            "preRelease": false
+          },
+          {
+            "apiVersion": "apps/v1",
+            "kind": "Deployment",
+            "preRelease": false
+          },
+          {
+            "apiVersion": "apps/v1",
+            "kind": "Deployment",
+            "preRelease": false
+          },
+          {
+            "apiVersion": "apps/v1",
+            "kind": "Deployment",
+            "preRelease": false
+          },
+          {
+            "apiVersion": "apps/v1",
+            "kind": "Deployment",
+            "preRelease": false
+          },
+          {
+            "apiVersion": "apps/v1",
+            "kind": "Deployment",
+            "preRelease": false
+          },
+          {
+            "apiVersion": "autoscaling/v2",
+            "kind": "HorizontalPodAutoscaler",
+            "preRelease": false
+          },
+          {
+            "apiVersion": "batch/v1",
+            "kind": "CronJob",
+            "preRelease": false
+          },
+          {
+            "apiVersion": "networking.k8s.io/v1",
+            "kind": "Ingress",
+            "preRelease": false
+          },
+          {
+            "apiVersion": "v1",
+            "kind": "ConfigMap",
+            "preRelease": false
+          },
+          {
+            "apiVersion": "v1",
+            "kind": "Secret",
+            "preRelease": false
+          },
+          {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "preRelease": false
+          },
+          {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "preRelease": false
+          },
+          {
+            "apiVersion": "v1",
+            "kind": "ServiceAccount",
+            "preRelease": false
+          },
+          {
+            "apiVersion": "rbac.authorization.k8s.io/v1",
+            "kind": "ClusterRoleBinding",
+            "preRelease": false
+          }
+        ],
+        "backstageEntities": []
+      },
+      {
+        "path": "plugins/kubernetes-backend/examples/dice-roller/metrics-server.yaml",
+        "kind": "kubernetes-manifest",
+        "resources": [
+          {
+            "apiVersion": "rbac.authorization.k8s.io/v1",
+            "kind": "ClusterRole",
+            "preRelease": false
+          },
+          {
+            "apiVersion": "rbac.authorization.k8s.io/v1beta1",
+            "kind": "ClusterRoleBinding",
+            "preRelease": true
+          },
+          {
+            "apiVersion": "rbac.authorization.k8s.io/v1beta1",
+            "kind": "RoleBinding",
+            "preRelease": true
+          },
+          {
+            "apiVersion": "apiregistration.k8s.io/v1beta1",
+            "kind": "APIService",
+            "preRelease": true
+          },
+          {
+            "apiVersion": "v1",
+            "kind": "ServiceAccount",
+            "preRelease": false
+          },
+          {
+            "apiVersion": "apps/v1",
+            "kind": "Deployment",
+            "preRelease": false
+          },
+          {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "preRelease": false
+          },
+          {
+            "apiVersion": "rbac.authorization.k8s.io/v1",
+            "kind": "ClusterRole",
+            "preRelease": false
+          },
+          {
+            "apiVersion": "rbac.authorization.k8s.io/v1",
+            "kind": "ClusterRoleBinding",
+            "preRelease": false
+          }
+        ],
+        "backstageEntities": []
+      }
+    ],
+    "terraform": [
+      {
+        "path": "contrib/terraform/techdocs-s3-storage/terraform.tf",
+        "kind": "terraform",
+        "requiredVersion": "unknown",
+        "requiredVersionConfidence": "unknown",
+        "providers": []
+      }
+    ],
+    "pulumi": [],
+    "workflows": [
+      {
+        "path": ".github/workflows/api-breaking-changes-comment.yml",
+        "kind": "github-workflow",
+        "name": "API Breaking Changes (comment)",
+        "actions": [
+          {
+            "action": "actions/cache",
+            "version": "27d5ce7f107fe9357f9df03efb73ab90386fccae # v5",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/cache",
+            "version": "27d5ce7f107fe9357f9df03efb73ab90386fccae # v5.0.5",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "peter-evans/create-or-update-comment",
+            "version": "71345be0265236311c031f5c7866368bd1eff043 # v4",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "peter-evans/find-comment",
+            "version": "3eae4d37986fb5a8592848f6a574fdf654e61f9e # v3",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/api-breaking-changes.yml",
+        "kind": "github-workflow",
+        "name": "API Breaking Changes (Trigger)",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/upload-artifact",
+            "version": "043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/actions/yarn-install",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": [
+          "22.x"
+        ]
+      },
+      {
+        "path": ".github/workflows/automate_area-labels.yml",
+        "kind": "github-workflow",
+        "name": "Automate area labels",
+        "actions": [
+          {
+            "action": "actions/labeler",
+            "version": "f27b608878404679385c85cfa523b85ccb86e213 # v6.1.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/automate_changeset_feedback.yml",
+        "kind": "github-workflow",
+        "name": "Automate changeset feedback",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/actions/changeset-feedback",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/automate_issue_labels.yml",
+        "kind": "github-workflow",
+        "name": "Automate issue labels",
+        "actions": [
+          {
+            "action": "actions-ecosystem/action-remove-labels",
+            "version": "2ce5d41b4b6aa8503e285553f75ed56e0a40bae0 # v1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/automate_merge_message.yml",
+        "kind": "github-workflow",
+        "name": "Automate merge message",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/automate_stale.yml",
+        "kind": "github-workflow",
+        "name": "Automate staleness",
+        "actions": [
+          {
+            "action": "actions/stale",
+            "version": "b5d41d4e1d5dceea10e7104786b73624c18a190f # v10.2.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/stale",
+            "version": "b5d41d4e1d5dceea10e7104786b73624c18a190f # v10.2.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/automate_yarn-lock-changes.yml",
+        "kind": "github-workflow",
+        "name": "Yarn Lock Changes",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "Simek/yarn-lock-changes",
+            "version": "59f47ee499424d2c2437c5aebf863b5c6d50a5bc # v0.14.1",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/ci-noop.yml",
+        "kind": "github-workflow",
+        "name": "CI Void",
+        "actions": [
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": [
+          "[22.x, 24.x]"
+        ]
+      },
+      {
+        "path": ".github/workflows/ci.yml",
+        "kind": "github-workflow",
+        "name": "CI",
+        "actions": [
+          {
+            "action": "actions/cache/restore",
+            "version": "27d5ce7f107fe9357f9df03efb73ab90386fccae # v5",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/cache/save",
+            "version": "27d5ce7f107fe9357f9df03efb73ab90386fccae # v5",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/upload-artifact",
+            "version": "043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/actions/yarn-install",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/actions/yarn-install",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/actions/yarn-install",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "crate-ci/typos",
+            "version": "631208b7aac2daa8b707f55e7331f9112b0e062d # v1.44.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": [
+          "${{ matrix.node-version }}",
+          "[22.x, 24.x]"
+        ]
+      },
+      {
+        "path": ".github/workflows/cron.yml",
+        "kind": "github-workflow",
+        "name": "Cron",
+        "actions": [
+          {
+            "action": "backstage/actions/cron",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/deploy_docker-image.yml",
+        "kind": "github-workflow",
+        "name": "Build and push Docker image",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/actions/yarn-install",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "docker/build-push-action",
+            "version": "d08e5c354a6adb9ed34480a06d141179aa583294 # v7.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "docker/login-action",
+            "version": "b45d80f862d83dbcd57f89517bcf500b2ab88fb2 # v4.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "docker/setup-buildx-action",
+            "version": "4d04d5d9486b7bd6fa91e7baf45bbb4f8b9deedd # v4.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": [
+          "${{ matrix.node-version }}",
+          "[22.x]"
+        ]
+      },
+      {
+        "path": ".github/workflows/deploy_microsite.yml",
+        "kind": "github-workflow",
+        "name": "Deploy Microsite",
+        "actions": [
+          {
+            "action": "actions/cache/restore",
+            "version": "27d5ce7f107fe9357f9df03efb73ab90386fccae # v5",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/cache/restore",
+            "version": "27d5ce7f107fe9357f9df03efb73ab90386fccae # v5",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/cache/save",
+            "version": "27d5ce7f107fe9357f9df03efb73ab90386fccae # v5",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/cache/save",
+            "version": "27d5ce7f107fe9357f9df03efb73ab90386fccae # v5",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/download-artifact",
+            "version": "3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/download-artifact",
+            "version": "3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/download-artifact",
+            "version": "3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/download-artifact",
+            "version": "3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/download-artifact",
+            "version": "3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/upload-artifact",
+            "version": "043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/upload-artifact",
+            "version": "043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/upload-artifact",
+            "version": "043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/upload-artifact",
+            "version": "043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/upload-artifact",
+            "version": "043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/actions/yarn-install",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/actions/yarn-install",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "JamesIves/github-pages-deploy-action",
+            "version": "d92aa235d04922e8f08b40ce78cc5442fcfbfa2f # v4.8.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": [
+          "22.x"
+        ]
+      },
+      {
+        "path": ".github/workflows/deploy_packages.yml",
+        "kind": "github-workflow",
+        "name": "Deploy Packages",
+        "actions": [
+          {
+            "action": "actions/cache",
+            "version": "27d5ce7f107fe9357f9df03efb73ab90386fccae # v5",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/actions/yarn-install",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": [
+          "${{ matrix.node-version }}",
+          "[22.x, 24.x]",
+          "[22.x]"
+        ]
+      },
+      {
+        "path": ".github/workflows/issue.yaml",
+        "kind": "github-workflow",
+        "name": "Issue",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "github/issue-labeler",
+            "version": "c1b0f9f52a63158c4adc09425e858e87b32e9685 # v3.4",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "redhat-plumbers-in-action/advanced-issue-labeler",
+            "version": "9e55064634b67244f7deb4211452b4a7217b93de # v2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "stefanbuck/github-issue-parser",
+            "version": "cb6e97157cbf851e3a393ff8d57c93a484cc323f # v3",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/mui-migration-tracker.yml",
+        "kind": "github-workflow",
+        "name": "MUI to BUI Migration Tracker",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/actions/yarn-install",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": [
+          "22.x"
+        ]
+      },
+      {
+        "path": ".github/workflows/notify_discord-pr.yml",
+        "kind": "github-workflow",
+        "name": "Discord PR notification",
+        "actions": [
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/scorecard.yml",
+        "kind": "github-workflow",
+        "name": "Scorecard supply-chain security",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/upload-artifact",
+            "version": "043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "github/codeql-action/upload-sarif",
+            "version": "68bde559dea0fdcac2102bfdf6230c5f70eb485e # v4.35.4",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "ossf/scorecard-action",
+            "version": "4eaacf0543bb3f2c246792bd56e8cdeffafb205a # v2.4.3",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/sync_bui-docs.yml",
+        "kind": "github-workflow",
+        "name": "Sync BUI Docs",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/actions/yarn-install",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": [
+          "22.x"
+        ]
+      },
+      {
+        "path": ".github/workflows/sync_code-formatting.yml",
+        "kind": "github-workflow",
+        "name": "Sync code formatting",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/actions/yarn-install",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "creyD/prettier_action",
+            "version": "8c18391fdc98ed0d884c6345f03975edac71b8f0 # v4.6",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": [
+          "${{ matrix.node-version }}"
+        ]
+      },
+      {
+        "path": ".github/workflows/sync_dependabot-changesets.yml",
+        "kind": "github-workflow",
+        "name": "Sync Dependabot changeset",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": [
+          "22.x"
+        ]
+      },
+      {
+        "path": ".github/workflows/sync_patch-cleanup.yml",
+        "kind": "github-workflow",
+        "name": "Sync Patch Cleanup",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/sync_patch-release.yml",
+        "kind": "github-workflow",
+        "name": "Sync Patch Release",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": [
+          "22.x"
+        ]
+      },
+      {
+        "path": ".github/workflows/sync_pull-requests-scheduled.yml",
+        "kind": "github-workflow",
+        "name": "Sync Pull Requests Scheduled",
+        "actions": [
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/actions/pr-automation",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/sync_pull-requests-trigger.yml",
+        "kind": "github-workflow",
+        "name": "Sync Pull Requests Trigger",
+        "actions": [
+          {
+            "action": "actions/upload-artifact",
+            "version": "043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/sync_pull-requests.yml",
+        "kind": "github-workflow",
+        "name": "Sync Pull Requests",
+        "actions": [
+          {
+            "action": "actions/download-artifact",
+            "version": "3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/actions/pr-automation",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/sync_release-manifest.yml",
+        "kind": "github-workflow",
+        "name": "Sync Release Manifest",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/actions/yarn-install",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": [
+          "22.x"
+        ]
+      },
+      {
+        "path": ".github/workflows/sync_renovate-changesets.yml",
+        "kind": "github-workflow",
+        "name": "Sync Renovate changeset",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/sync_snyk-github-issues.yml",
+        "kind": "github-workflow",
+        "name": "Sync Snyk GitHub issues",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/actions/yarn-install",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "snyk/actions/node",
+            "version": "9cf6ca713d71123d2d229cc3d7f145b96ea3c518 # master",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": [
+          "22.x"
+        ]
+      },
+      {
+        "path": ".github/workflows/sync_snyk-monitor.yml",
+        "kind": "github-workflow",
+        "name": "Sync Snyk Monitoring",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "github/codeql-action/upload-sarif",
+            "version": "68bde559dea0fdcac2102bfdf6230c5f70eb485e # v4.35.4",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "snyk/actions/node",
+            "version": "9cf6ca713d71123d2d229cc3d7f145b96ea3c518 # master",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "snyk/actions/node",
+            "version": "9cf6ca713d71123d2d229cc3d7f145b96ea3c518 # master",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/sync_version-packages.yml",
+        "kind": "github-workflow",
+        "name": "Sync Version Packages PR",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/changesets-action",
+            "version": "a39baf18913e669734ffb00c2fd9900472cfa240 # v2.3.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": [
+          "22.x"
+        ]
+      },
+      {
+        "path": ".github/workflows/verify_accessibility-noop.yml",
+        "kind": "github-workflow",
+        "name": "Accessibility",
+        "actions": [
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/verify_accessibility.yml",
+        "kind": "github-workflow",
+        "name": "Accessibility",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/actions/yarn-install",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": [
+          "22.x"
+        ]
+      },
+      {
+        "path": ".github/workflows/verify_chromatic-noop.yml",
+        "kind": "github-workflow",
+        "name": "Chromatic Void",
+        "actions": [
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/verify_chromatic.yml",
+        "kind": "github-workflow",
+        "name": "Chromatic",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/actions/yarn-install",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "chromaui/action",
+            "version": "7aca53e7aa87489020a97f633c1e7e82c12e5973 # latest",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "mshick/add-pr-comment",
+            "version": "8e4927817251f1ff60c001f04568532b38e0b4a0 # v3",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "${{ matrix.os }}"
+        ],
+        "nodeVersions": [
+          "${{ matrix.node-version }}",
+          "[22.x]"
+        ]
+      },
+      {
+        "path": ".github/workflows/verify_codeql.yml",
+        "kind": "github-workflow",
+        "name": "Verify CodeQL",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "github/codeql-action/analyze",
+            "version": "68bde559dea0fdcac2102bfdf6230c5f70eb485e # v4.35.4",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "github/codeql-action/autobuild",
+            "version": "68bde559dea0fdcac2102bfdf6230c5f70eb485e # v4.35.4",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "github/codeql-action/init",
+            "version": "68bde559dea0fdcac2102bfdf6230c5f70eb485e # v4.35.4",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/verify_docs-quality.yml",
+        "kind": "github-workflow",
+        "name": "Verify Docs Quality",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/verify_e2e-linux-noop.yml",
+        "kind": "github-workflow",
+        "name": "E2E Linux Void",
+        "actions": [
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": [
+          "[22.x, 24.x]"
+        ]
+      },
+      {
+        "path": ".github/workflows/verify_e2e-linux.yml",
+        "kind": "github-workflow",
+        "name": "E2E Linux",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/upload-artifact",
+            "version": "043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/actions/yarn-install",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": [
+          "${{ matrix.node-version }}",
+          "[22.x, 24.x]"
+        ]
+      },
+      {
+        "path": ".github/workflows/verify_e2e-techdocs.yml",
+        "kind": "github-workflow",
+        "name": "E2E Techdocs",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-python",
+            "version": "a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/actions/yarn-install",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": [
+          "${{ matrix.node-version }}",
+          "[22.x, 24.x]"
+        ]
+      },
+      {
+        "path": ".github/workflows/verify_e2e-windows-noop.yml",
+        "kind": "github-workflow",
+        "name": "E2E Windows Void",
+        "actions": [
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "windows-2025"
+        ],
+        "nodeVersions": [
+          "[22.x, 24.x]"
+        ]
+      },
+      {
+        "path": ".github/workflows/verify_e2e-windows.yml",
+        "kind": "github-workflow",
+        "name": "E2E Windows",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-python",
+            "version": "a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/actions/yarn-install",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "browser-actions/setup-chrome",
+            "version": "803ef6dfb4fdf22089c9563225d95e4a515820a0 # latest",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "microsoft/setup-msbuild",
+            "version": "30375c66a4eea26614e0d39710365f22f8b0af57 # v3.0.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "windows-2025"
+        ],
+        "nodeVersions": [
+          "${{ matrix.node-version }}",
+          "[22.x, 24.x]"
+        ]
+      },
+      {
+        "path": ".github/workflows/verify_fossa.yml",
+        "kind": "github-workflow",
+        "name": "Verify FOSSA",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/verify_microsite_accessibility-noop.yml",
+        "kind": "github-workflow",
+        "name": "Microsite Accessibility",
+        "actions": [
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/verify_microsite_accessibility.yml",
+        "kind": "github-workflow",
+        "name": "Microsite Accessibility",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": [
+          "22.x"
+        ]
+      },
+      {
+        "path": ".github/workflows/verify_microsite-noop.yml",
+        "kind": "github-workflow",
+        "name": "Microsite Void",
+        "actions": [
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      },
+      {
+        "path": ".github/workflows/verify_microsite.yml",
+        "kind": "github-workflow",
+        "name": "Microsite",
+        "actions": [
+          {
+            "action": "actions/cache/restore",
+            "version": "27d5ce7f107fe9357f9df03efb73ab90386fccae # v5",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/cache/restore",
+            "version": "27d5ce7f107fe9357f9df03efb73ab90386fccae # v5",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/cache/save",
+            "version": "27d5ce7f107fe9357f9df03efb73ab90386fccae # v5",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/cache/save",
+            "version": "27d5ce7f107fe9357f9df03efb73ab90386fccae # v5",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/download-artifact",
+            "version": "3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/download-artifact",
+            "version": "3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-python",
+            "version": "a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/upload-artifact",
+            "version": "043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/upload-artifact",
+            "version": "043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/upload-artifact",
+            "version": "043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/upload-artifact",
+            "version": "043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/upload-artifact",
+            "version": "043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/actions/yarn-install",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "backstage/actions/yarn-install",
+            "version": "2cd6978b476cbdc39fec48346f8b6ca13199dd6a # v0.7.8",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": [
+          "22.x"
+        ]
+      },
+      {
+        "path": ".github/workflows/verify_windows.yml",
+        "kind": "github-workflow",
+        "name": "Verify Master Branch on Windows",
+        "actions": [
+          {
+            "action": "actions/checkout",
+            "version": "de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "actions/setup-node",
+            "version": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0",
+            "versionConfidence": "declared"
+          },
+          {
+            "action": "step-security/harden-runner",
+            "version": "58077d3c7e43986b6b15fba718e8ea69e387dfcc # v2.15.1",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "windows-2025"
+        ],
+        "nodeVersions": [
+          "${{ matrix.node-version }}",
+          "[22.x, 24.x]"
+        ]
+      },
+      {
+        "path": ".github/workflows/welcome.yml",
+        "kind": "github-workflow",
+        "name": "Add a welcome comment",
+        "actions": [
+          {
+            "action": "actions/github-script",
+            "version": "ed597411d8f924073f98dfc5c65a23a2325f34cd # v8",
+            "versionConfidence": "declared"
+          }
+        ],
+        "runners": [
+          "ubuntu-latest"
+        ],
+        "nodeVersions": []
+      }
+    ]
+  },
+  "unknownVersions": [
+    {
+      "source": "dockerfile",
+      "path": "contrib/docker/minimal-hardened-image/Dockerfile",
+      "item": "cgr.dev/chainguard/wolfi-base",
+      "reason": "base image tag is absent or floating"
+    },
+    {
+      "source": "dockerfile",
+      "path": "contrib/docker/minimal-hardened-image/Dockerfile",
+      "item": "cgr.dev/chainguard/wolfi-base",
+      "reason": "base image tag is absent or floating"
+    },
+    {
+      "source": "kubernetes-manifest",
+      "path": "contrib/kubernetes/basic_kubernetes_example_with_helm/backstage/templates/ingress.yaml",
+      "item": "Ingress (networking.k8s.io/v1beta1)",
+      "reason": "pre-release Kubernetes API version; verify against the cluster support window"
+    },
+    {
+      "source": "kubernetes-manifest",
+      "path": "contrib/kubernetes/basic_kubernetes_example_with_helm/backstage/templates/ingress.yaml",
+      "item": "Ingress (networking.k8s.io/v1beta1)",
+      "reason": "pre-release Kubernetes API version; verify against the cluster support window"
+    },
+    {
+      "source": "kubernetes-manifest",
+      "path": "contrib/kubernetes/basic_kubernetes_example_with_helm/ingress.yaml",
+      "item": "Ingress (extensions/v1beta1)",
+      "reason": "pre-release Kubernetes API version; verify against the cluster support window"
+    },
+    {
+      "source": "kubernetes-manifest",
+      "path": "plugins/kubernetes-backend/examples/dice-roller/metrics-server.yaml",
+      "item": "APIService (apiregistration.k8s.io/v1beta1)",
+      "reason": "pre-release Kubernetes API version; verify against the cluster support window"
+    },
+    {
+      "source": "kubernetes-manifest",
+      "path": "plugins/kubernetes-backend/examples/dice-roller/metrics-server.yaml",
+      "item": "ClusterRoleBinding (rbac.authorization.k8s.io/v1beta1)",
+      "reason": "pre-release Kubernetes API version; verify against the cluster support window"
+    },
+    {
+      "source": "kubernetes-manifest",
+      "path": "plugins/kubernetes-backend/examples/dice-roller/metrics-server.yaml",
+      "item": "RoleBinding (rbac.authorization.k8s.io/v1beta1)",
+      "reason": "pre-release Kubernetes API version; verify against the cluster support window"
+    },
+    {
+      "source": "terraform",
+      "path": "contrib/terraform/techdocs-s3-storage/terraform.tf",
+      "item": "required_version",
+      "reason": "no required_version constraint"
+    }
+  ],
+  "notes": [
+    "The repository baseline is a Backstage TypeScript/Yarn monorepo; this inventory preserves the existing package roles and workflows and changes no runtime behaviour.",
+    "This inventory is generated from repository files only. It performs no network access and resolves no lockfile, so dependency entries are the declared ranges rather than installed versions.",
+    "Versions that cannot be determined from the file itself are recorded as \"unknown\" rather than assumed to be compliant.",
+    "The report contains no timestamp so that regenerating it on an unchanged tree yields no diff.",
+    "Backstage catalog entities and scaffolder templates reuse the Kubernetes `apiVersion`/`kind` envelope. They are counted as `backstageEntityFiles` and excluded from the Kubernetes surface so they cannot inflate it."
+  ]
+}

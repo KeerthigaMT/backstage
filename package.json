@@ -42,6 +42,8 @@
     "lint:docs": "node ./scripts/check-docs-quality",
     "lint:peer-deps": "backstage-repo-tools peer-deps",
     "lint:type-deps": "backstage-repo-tools type-deps",
+    "modernization:baseline": "node ./scripts/modernization/baseline.js",
+    "modernization:baseline:check": "node ./scripts/modernization/baseline.js --check",
     "mui-to-bui": "node scripts/mui-to-bui/backstage-migration-analytics.js",
     "new": "backstage-cli new",
     "patch-pr": "node .patches/create-pr-patch.js",

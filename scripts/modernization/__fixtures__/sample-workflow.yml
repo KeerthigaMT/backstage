@@ -1,0 +1,25 @@
+name: Fixture CI
+on:
+  push:
+    branches: [master]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      # Deliberately unversioned — must be reported as unknown.
+      - uses: ./.github/actions/local-composite
+      - name: Build
+        run: echo build
+
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          node-version: 22
+      - run: echo test
