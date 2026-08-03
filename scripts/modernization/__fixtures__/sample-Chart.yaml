@@ -1,0 +1,6 @@
+apiVersion: v2
+name: backstage-fixture
+description: Fixture chart for the modernization baseline scanners.
+type: application
+version: 1.4.2
+appVersion: "1.28.0"

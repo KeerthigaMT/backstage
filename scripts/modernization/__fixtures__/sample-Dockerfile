@@ -1,0 +1,12 @@
+# Fixture covering the three ways a base image can be referenced.
+FROM node:24-trixie-slim AS build
+WORKDIR /app
+RUN echo "pinned tag"
+
+# No tag at all — must be reported as unknown, not assumed to be latest.
+FROM cgr.dev/chainguard/wolfi-base
+RUN echo "floating"
+
+# Digest pinned, and a registry port that must survive tag splitting.
+FROM registry.example.com:5000/backstage/backend@sha256:0000000000000000000000000000000000000000000000000000000000000000 AS runtime
+CMD ["node", "index.js"]

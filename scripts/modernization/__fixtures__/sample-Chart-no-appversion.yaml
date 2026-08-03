@@ -1,0 +1,5 @@
+apiVersion: v2
+name: backstage-fixture-unpinned
+description: Chart with no appVersion, to exercise unknown-version handling.
+type: application
+version: 0.1.0
